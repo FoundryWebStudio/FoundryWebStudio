@@ -38,6 +38,9 @@ SEO and AEO are included with every website: structured data, sitemap, answer-fi
 - [How AI assistants decide which businesses to recommend](https://foundryweb.dev/journal/get-recommended-by-ai/)
 - [Do you need a website if you have a Google Business Profile?](https://foundryweb.dev/journal/google-business-profile-vs-website/)
 
+### Open source
+
+  - [foundry-sparks](https://github.com/FoundryWebStudio/foundry-sparks) — a dependency-free canvas spark burst that respects reduced motion.
 ### Stack
 
 Next.js · TypeScript · Tailwind CSS · GSAP · WebGL · Cloudflare Pages · Supabase
